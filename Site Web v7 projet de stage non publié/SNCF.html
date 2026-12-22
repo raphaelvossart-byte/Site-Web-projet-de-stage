@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ateliers SNCF - OneTech Engineering</title>
+    <link rel="stylesheet" href="Site web.css">
+</head>
+<body>
+
+<nav class="nav-container">
+    <a href="Site web.html" class="logo"><img src="logo.png" alt="logo" style="width: 130px;"></a>   
+    <a href="Qui sommes nous.html" class="nav-items"><span>Qui sommes nous</span></a>
+    <a href="Projets de référence.html" class="nav-items"><span>Projets de référence</span></a>
+</nav>    
+    
+<header>
+    <h1 id="texte" class="titre">Ateliers SNCF</h1>
+</header>
+
+<div class="container">
+    <div class="grid-item">
+        <div class="slider">
+            <div id="slides" class="slides">
+                <div class="slide">
+                    <img src="SNCF.png" alt="SNCF">
+                </div>
+
+                <div class="slide">
+                    <img src="SNCF Chaufferie plan.png" alt="sncf plan">
+                </div>
+
+                <div class="slide">
+                    <div class="image-box8">
+                        <div class="nav-image-link img22"><img src="SNCF3.png" alt="sncf"></div>
+                        <div class="nav-image-link img21"><img src="SNCF2.png" alt="sncf"></div>
+                        <div class="nav-image-link img23"><img src="SNCF4.png" alt="sncf"></div>
+                        <div class="nav-image-link img20"><img src="SNCF1.png" alt="sncf"></div>
+                    </div>
+                </div> 
+            </div>
+
+        <button class="prev" onclick="prevSlide()">
+            ❮
+            <div class="overlay-text">Précédent</div>
+        </button>
+
+        <button class="next" onclick="nextSlide()">
+            ❯
+            <div class="overlay-text">Suivant</div>
+        </button>   
+        </div>
+    </div>
+
+    <div class="grid-item2">
+        <table>
+            <tbody>
+                <tr>
+                    <th scope="row">Maîtrise d'ouvrage</th>
+                    <td>Gares & Connexions</td>
+                </tr>
+                <tr>
+                    <th scope="row">Adresse</th>
+                    <td>166 Avenue de la République, 92320 Châtillon</td>
+                </tr>
+                <tr>    
+                    <th scope="row">Missions</th>
+                    <td>Élaboration des plans CVC, de désenfumage et de plomberie dans le cadre de la :<br>
+                        - Mise en place des réseaux d'alimentation et de distribution d'eau froide<br>
+                        - Mise en place du ballon de préparation d'ECS bi-énergie (solaire/thermodynamique) à partir de la
+                        production solaire et du réseau d'alimentation et de distribution d'Eau Chaude Sanitaire<br>
+                        - Mise en place des équipements et accessoires de plomberie<br>
+                        - Mise en place des réseaux d'évacuation d'Eau de Pluie par système gravitaire
+                    </td>
+                </tr>
+                <tr>
+                    <th scope="row">Architecte</th>
+                    <td>AREP</td>
+                </tr>
+                <tr>
+                    <th scope="row">Durée de l'opération</th>
+                    <td>Janvier 2023 - Septembre 2024</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+    <script src="Site web.js"></script>
+</body>
+</html>
